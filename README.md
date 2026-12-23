@@ -77,9 +77,9 @@ git clone https://github.com/florianfoz/Tolza-VScode-Plugin.git
 
 # License
 
-The source code of the Tolza VS Code Plugin is licensed under the **Apache License, Version 2.0**.
+The source code of the Tolza VS Code Plugin is licensed under the **CCARRL-1.0**.
 
-You may use, modify, reproduce, distribute, and create derivative works from the source code, including for commercial purposes, subject to the terms and conditions of the Apache License 2.0.
+You may use, modify, reproduce, distribute, and create derivative works from the source code, including for commercial purposes, subject to the terms and conditions of the CCARRL-1.0.
 
 See the [`LICENSE`](LICENSE) file for the complete license text.
 
@@ -91,9 +91,9 @@ Additional information concerning the project identity, branding, and third-part
 
 The Tolza name, wordmark, logos, icons, and other elements of the Tolza visual identity are separate from the source code license.
 
-The Apache License 2.0 does **not** grant permission to use the Tolza name, logos, or other branding in a way that suggests that a fork, derivative project, extension, distribution, or service is officially maintained, endorsed, or sponsored by the Tolza project or TheProgrammare.
+The CCARRL-1.0 does **not** grant permission to use the Tolza name, logos, or other branding in a way that suggests that a fork, derivative project, extension, distribution, or service is officially maintained, endorsed, or sponsored by the Tolza project or TheProgrammare.
 
-Forks and derivative works are permitted under the Apache License 2.0. However, they should use a distinct name and visual identity and should not present themselves as the official Tolza VS Code Plugin.
+Forks and derivative works are permitted under the CCARRL-1.0. However, they should use a distinct name and visual identity and should not present themselves as the official Tolza VS Code Plugin.
 
 See [`NOTICE`](NOTICE) for additional information.
 
@@ -108,7 +108,7 @@ Other projects using the Tolza source code are not necessarily affiliated with o
 
 Copyright © 2026 Foz Florian - Tolza VScode Plugin
 
-The Tolza VScode Plugin source code is licensed under the Apache License 2.0.
+The Tolza VScode Plugin source code is licensed under the CCARRL-1.0.
 
 Source: https://github.com/florianfoz/Tolza-VScode-Plugin
 
